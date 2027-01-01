@@ -78,7 +78,7 @@
   <div class="parallax-overlay"></div>
 
   <!-- HEADER -->
-  {% unless page.url contains 'gracias-newsletter' %}
+{% unless page.url contains 'gracias-newsletter' or page.url contains 'confirmacion-newsletter' %}
   {% include header.html %}
 {% endunless %}
 
